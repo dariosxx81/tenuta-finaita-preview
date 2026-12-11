@@ -34,6 +34,34 @@
         "price": 10.9,
         "img": "wp-content/uploads/2026/11/photo_4_1092x1440-300x300.webp",
         "url": "product/crema-al-pistacchio/"
+    },
+    "70": {
+        "id": 70,
+        "name": "Crema alla Gianduia Fondente",
+        "price": 20,
+        "img": "wp-content/uploads/2026/12/crema-gianduia-fondente-300x300.jpg",
+        "url": "product/crema-alla-gianduia-fondente/"
+    },
+    "72": {
+        "id": 72,
+        "name": "Crema alla Gianduia Crunch",
+        "price": 20,
+        "img": "wp-content/uploads/2026/12/crema-gianduia-crunch-300x300.jpg",
+        "url": "product/crema-alla-gianduia-crunch/"
+    },
+    "74": {
+        "id": 74,
+        "name": "Croccante alla Nocciola",
+        "price": 20,
+        "img": "wp-content/uploads/2026/12/croccante-nocciola-300x300.jpg",
+        "url": "product/croccante-alla-nocciola/"
+    },
+    "76": {
+        "id": 76,
+        "name": "Croccante al Pistacchio",
+        "price": 20,
+        "img": "wp-content/uploads/2026/12/croccante-pistacchio-300x300.jpg",
+        "url": "product/croccante-al-pistacchio/"
     }
 };
 

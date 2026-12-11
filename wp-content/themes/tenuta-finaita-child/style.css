@@ -3623,3 +3623,38 @@ body.single-product section.related.products ul.products {
     grid-template-columns: minmax(0, 1fr) !important;
   }
 }
+
+
+/* Fix gallery grid uniform cards & Lightbox modal overlay */
+.tf-gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+@media (max-width: 767px) {
+    .tf-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+.tf-gallery-card {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 4 / 5 !important;
+}
+.tf-gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.tf-lightbox-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(16, 18, 16, 0.92);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    backdrop-filter: blur(4px);
+}
+.tf-lightbox-modal[style*="display: none"] {
+    display: none !important;
+}

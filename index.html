@@ -222,13 +222,13 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
                  @mouseleave="start()">
                             <div class="tf-hero-slide"
                      :class="{ 'active': active === 0 }"
-                     style="background-image: url('wp-content/uploads/tenuta-finaita/photo_5_1942x809.webp');"></div>
+                     style="background-image: url('wp-content/uploads/tenuta-finaita/foto_tenuta_1.jpg');"></div>
                             <div class="tf-hero-slide"
                      :class="{ 'active': active === 1 }"
                      style="background-image: url('wp-content/uploads/tenuta-finaita/photo_18_1122x1402.webp');"></div>
                             <div class="tf-hero-slide"
                      :class="{ 'active': active === 2 }"
-                     style="background-image: url('wp-content/uploads/tenuta-finaita/photo_17_1092x1440.webp');"></div>
+                     style="background-image: url('wp-content/uploads/tenuta-finaita/foto_tenuta_3.jpg');"></div>
             
             <div class="tf-hero-overlay"></div>
 
@@ -258,10 +258,10 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
                                                     <span class="tf-eyebrow" style="color: #FAF7F2; margin-bottom: 18px;">
                                 Raccolta artigianale · Dal 1960                            </span>
                         
-                        <h1>Dai panieri dei nonni<br><em>ai quattro vasetti.</em></h1>
+                        <h1>Dai panieri dei nonni<br><em>alle nostre specialità.</em></h1>
 
                                                     <p style="color: rgba(250,247,242,0.9); font-size: clamp(1rem, 1.3vw, 1.15rem); max-width: 600px; margin-bottom: 32px;">
-                                Pasta pura 100%, crema alla nocciola, gianduia e crema al pistacchio in vasetti da 190 g.                            </p>
+                                Pasta pura 100%, creme spalmabili alla nocciola, gianduia, pistacchio e croccanti artigianali dell’Etna.                            </p>
                                             </div>
                 
                 <div style="display: flex; gap: 14px; flex-wrap: wrap;">
@@ -514,7 +514,7 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 				<div class="elementor-widget-container">
 					        <div x-data="{ lightboxSrc: '', lightboxCap: '', open(s, c) { this.lightboxSrc = s; this.lightboxCap = c; }, close() { this.lightboxSrc = ''; } }">
             <div class="tf-gallery-grid">
-                                    <div class="tf-gallery-card is-wide"
+                                    <div class="tf-gallery-card"
                          @click="open('wp-content/uploads/tenuta-finaita/photo_5_1942x809.webp', 'I nostri vasetti tra le nocciole appena raccolte')">
                         <img decoding="async" src="wp-content/uploads/tenuta-finaita/photo_5_1942x809.webp" alt="I nostri vasetti tra le nocciole appena raccolte" loading="lazy" />
                                                     <div class="tf-gallery-cap">I nostri vasetti tra le nocciole appena raccolte</div>
@@ -552,10 +552,9 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
                             </div>
 
             <!-- Lightbox Preview Modal -->
-            <div x-show="lightboxSrc !== ''"
+            <div class="tf-lightbox-modal"
+                 x-show="lightboxSrc !== ''"
                  x-cloak
-                 style="display:none; position:fixed; inset:0; background:rgba(20,20,20,0.92); z-index:3000; align-items:center; justify-content:center; padding:24px;"
-                 :style="lightboxSrc !== '' ? 'display:flex' : 'display:none'"
                  @click.self="close()"
                  @keydown.escape.window="close()">
                 <div style="position:relative; max-width:92vw; text-align:center;">
@@ -1036,14 +1035,14 @@ jQuery.uiBackCompat = true;
 </script>
 <script id="jquery-ui-core-js" src="wp-includes/js/jquery/ui/core.min.js"></script>
 <script id="elementor-frontend-js-before">
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Condividi su Facebook","shareOnX":"Condividi su X","pinIt":"Pinterest","download":"Download","downloadImage":"Scarica immagine","fullscreen":"Schermo intero","zoom":"Zoom","share":"Condividi","playVideo":"Riproduci video","previous":"Precedente","next":"Successivo","close":"Chiudi","a11yCarouselPrevSlideMessage":"Diapositiva precedente","a11yCarouselNextSlideMessage":"Prossima diapositiva","a11yCarouselFirstSlideMessage":"Questa \u00e9 la prima diapositiva","a11yCarouselLastSlideMessage":"Questa \u00e8 l'ultima diapositiva","a11yCarouselPaginationBulletMessage":"Vai alla diapositiva"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet verticale","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet orizzontale","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.3.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"hello-theme-header-footer":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"import-export-customization":true},"urls":{"assets":"wp-content\/plugins\/elementor\/assets\/","ajaxurl":"wp-admin\/admin-ajax.php","uploadUrl":"wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"c54d39157a","atomicFormsSendForm":"f0f37ad832"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":19,"title":"Tenuta%20Finaita","excerpt":"","featuredImage":false}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Condividi su Facebook","shareOnX":"Condividi su X","pinIt":"Pinterest","download":"Download","downloadImage":"Scarica immagine","fullscreen":"Schermo intero","zoom":"Zoom","share":"Condividi","playVideo":"Riproduci video","previous":"Precedente","next":"Successivo","close":"Chiudi","a11yCarouselPrevSlideMessage":"Diapositiva precedente","a11yCarouselNextSlideMessage":"Prossima diapositiva","a11yCarouselFirstSlideMessage":"Questa \u00e9 la prima diapositiva","a11yCarouselLastSlideMessage":"Questa \u00e8 l'ultima diapositiva","a11yCarouselPaginationBulletMessage":"Vai alla diapositiva"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet verticale","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet orizzontale","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.3.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"hello-theme-header-footer":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"import-export-customization":true},"urls":{"assets":"wp-content\/plugins\/elementor\/assets\/","ajaxurl":"wp-admin\/admin-ajax.php","uploadUrl":"wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"a86516c220","atomicFormsSendForm":"f8835bedcb"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":19,"title":"Tenuta%20Finaita","excerpt":"","featuredImage":false}};
 //# sourceURL=elementor-frontend-js-before
 </script>
 <script id="elementor-frontend-js" src="wp-content/plugins/elementor/assets/js/frontend.min.js"></script>
 <script id="swiper-js" src="wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js"></script>
 <script id="alpinejs-js" defer src="https://unpkg.com/alpinejs@3.14.3/dist/cdn.min.js?ver=3.14.3"></script>
 <script id="tenuta-main-js-js-extra">
-var tenutaConfig = {"ajaxUrl":"wp-admin/admin-ajax.php","nonce":"9c4760895a","cartUrl":"cart/","shopUrl":"shop/"};
+var tenutaConfig = {"ajaxUrl":"wp-admin/admin-ajax.php","nonce":"2eda77f469","cartUrl":"cart/","shopUrl":"shop/"};
 //# sourceURL=tenuta-main-js-js-extra
 </script>
 <script id="tenuta-main-js-js" src="wp-content/themes/tenuta-finaita-child/assets/js/tenuta-main.js"></script>
